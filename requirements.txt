@@ -1,0 +1,3 @@
+# Uses only Python standard library modules (sqlite3, re, os).
+# Optional future upgrade:
+# openai>=1.0.0
